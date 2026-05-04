@@ -1,0 +1,16 @@
+# Core Dependencies
+torch
+numpy
+requests
+datasets
+
+# Mac Stack (Apple Silicon)
+mlx-lm
+
+# General Stack (PyTorch / Hugging Face)
+transformers
+trl
+peft
+accelerate
+bitsandbytes # Note: Primarily for Linux/NVIDIA GPUs
+huggingface_hub
